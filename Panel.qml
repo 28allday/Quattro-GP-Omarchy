@@ -4,6 +4,7 @@ import Quickshell.Wayland
 import QtQuick
 import QtQuick.Window
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "game"
 
@@ -41,8 +42,8 @@ Item {
     // Only the surround is themed. The game itself is fixed artwork at a fixed
     // palette -- recolouring a 1982 arcade cabinet to match the desktop would
     // be the one change guaranteed to stop it looking like one.
-    property color background: Color.menu.background
-    property color border: Color.menu.border
+    property color background: Commons.Color.menu.background
+    property color border: Commons.Color.menu.border
     property var borderSpec: Border.surfaceSpec("menu", "border", border,
                                                 Math.max(1, Style.space(2)))
     readonly property int cornerRadius: Style.cornerRadius
